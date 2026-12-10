@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Sham Melbin
@@ -6,7 +7,7 @@
 
 Building web applications, backend services, and practical software tools.
 
-[Portfolio](https://shammelbin.github.io) · [GitHub](https://github.com/SHAMMELBIN) · [LinkedIn](YOUR_LINKEDIN_URL)
+[Portfolio](https://shammelbin.github.io/portfolio/) · [GitHub](https://github.com/SHAMMELBIN) · [LinkedIn](https://www.linkedin.com/in/sham-melbin-8b074141b/)
 
 </div>
 
@@ -20,7 +21,7 @@ Software Engineer with approximately 3 years of experience building web applicat
 - Builds and integrates REST APIs, authentication flows, and third-party services.
 - Worked on enterprise SharePoint migration involving 500+ sites and approximately 50 GB of content.
 - Hands-on experience with Microsoft Graph API, SharePoint REST API, PowerShell, Azure, AKS, Docker, and AWS Lightsail.
-- Currently building **[Shipyard AI](https://github.com/SHAMMELBIN/shipyard-ai)**.
+- Continuously learning software architecture, problem-solving, and backend engineering.
 
 ## Tech Stack
 
@@ -50,32 +51,17 @@ Software Engineer with approximately 3 years of experience building web applicat
 
 ## Selected Work
 
-### [Shipyard AI](https://github.com/SHAMMELBIN/shipyard-ai)
-A full-stack SaaS project in active development, built around a layered backend architecture and Microsoft SQL Server.
-
-**Focus:** React, TypeScript, Node.js, Express, SQL Server.
-
 ### AVAMigration — Enterprise SharePoint Migration
+
 Worked on migration workflows for 500+ SharePoint sites, handling approximately 50 GB of content across files, lists, pages, and permissions.
 
 **Focus:** Microsoft Graph API, SharePoint REST API, PowerShell, Azure, AKS, Docker.
 
 ### QR-based Attendance & Meeting Platform
+
 Worked on an attendance and meeting platform with QR-based attendance, scheduling, authentication, and reporting. The platform handled 1,000–5,000 attendance and meeting records.
 
 **Focus:** React, Node.js, REST APIs, authentication, reporting.
-
-## GitHub Activity
-
-<div align="center">
-
-![Sham's GitHub stats](https://github-readme-stats.vercel.app/api?username=SHAMMELBIN&show_icons=true&hide_border=true&rank_icon=github)
-
-![Sham's GitHub streak](https://streak-stats.demolab.com?user=SHAMMELBIN&hide_border=true)
-
-![Contribution snake](https://raw.githubusercontent.com/SHAMMELBIN/SHAMMELBIN/output/github-contribution-grid-snake.svg)
-
-</div>
 
 ---
 
